@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+rest_api_demo/server/target/
